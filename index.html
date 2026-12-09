@@ -196,7 +196,7 @@
   <a href="#booking" class="nav-cta">Réserver directement</a>
 </nav>
 
-<!-- HERO — vraie photo, balnéo illuminée -->
+<!-- HERO -->
 <section id="hero">
   <div class="hero-img"></div>
   <div class="hero-overlay"></div>
@@ -247,7 +247,7 @@
       <span class="s-tag">Le lieu</span>
       <h2 class="s-heading">On ne vient pas ici par hasard.<br>On vient pour <em>souffler.</em></h2>
       <p class="intro-pull">Une baignoire balnéo pour deux, les aurores boréales projetées au plafond, du champagne posé sur du bois brut.</p>
-      <p class="intro-body">38 m² au cœur de Boulogne-sur-Mer. Pas un hôtel — quelque chose de plus intime. Un appartement où les lumières sont déjà tamisées à votre arrivée, où la musique joue doucement, où rien ne vous attend sauf du temps libre.<br><br>À 5 minutes à pied de tout, à des années-lumière du quotidien.</p>
+      <p class="intro-body">38 m² au cœur de Boulogne-sur-Mer. Pas un hôtel. Quelque chose de plus intime. Un appartement où les lumières sont déjà tamisées à votre arrivée, où la musique joue doucement, où rien ne vous attend sauf du temps libre.<br><br>À 5 minutes à pied de tout, à des années-lumière du quotidien.</p>
       <a href="#booking" class="intro-cta">Réserver directement</a>
     </div>
     <div class="intro-photo">
@@ -269,10 +269,10 @@
     <div class="balneo-text">
       <span class="balneo-tag">L'expérience signature</span>
       <h2 class="balneo-title">Le jacuzzi<br>sous les <em>aurores</em></h2>
-      <p class="balneo-quote">Les jets s'allument. Le plafond s'embrase. Le temps s'arrête.</p>
+      <p class="balneo-quote">Les jets s'allument. Le plafond s'illumine. Le temps s'arrête.</p>
       <div class="balneo-details">
         <div class="bd"><span class="bd-dot"></span><span>Baignoire balnéo 2 places avec jets de massage</span></div>
-        <div class="bd"><span class="bd-dot"></span><span>Projection aurores boréales au plafond — unique en France du Nord</span></div>
+        <div class="bd"><span class="bd-dot"></span><span>Projection aurores boréales au plafond, unique en France du Nord</span></div>
         <div class="bd"><span class="bd-dot"></span><span>Carrelage sauge, miroir doré, plateau en chêne brut</span></div>
         <div class="bd"><span class="bd-dot"></span><span>Peignoirs, produits de douche et linge fournis</span></div>
         <div class="bd"><span class="bd-dot"></span><span>Pack champagne &amp; décoration romantique sur demande (+59€)</span></div>
@@ -281,7 +281,7 @@
   </div>
 </section>
 
-<!-- ATMOSPHERE — 2 photos -->
+<!-- ATMOSPHERE -->
 <section id="atmo">
   <div class="atmo-row">
     <div class="atmo-cell">
@@ -303,27 +303,49 @@
       <h2 class="pitch-heading">Le meilleur tarif.<br><em>Sans intermédiaire.</em></h2>
     </div>
     <div class="pitch-right">
-      <p class="pitch-p">En passant par Airbnb, 15 à 20% de votre paiement part en frais de service. En réservant directement auprès d'Alice, ces frais disparaissent — vous payez moins pour exactement la même expérience.</p>
-      <p class="pitch-p">Tarif garanti inférieur. Contact direct avec l'hôte pour toute demande spéciale. Flexibilité sur les horaires. Et la possibilité de préparer une surprise — le pack romantique champagne &amp; ballons reste entre vous.</p>
+      <p class="pitch-p">En passant par Airbnb, 15 à 20% de votre paiement part en frais de service. En réservant directement auprès d'Alice, ces frais disparaissent : vous payez moins pour exactement la même expérience.</p>
+      <p class="pitch-p">Tarif garanti inférieur. Contact direct avec l'hôte pour toute demande spéciale. Flexibilité sur les horaires. Et la possibilité de préparer une surprise, le pack romantique champagne &amp; ballons reste entre vous.</p>
       <span class="pitch-saving">−15 à −20%</span>
       <span class="pitch-saving-label">par rapport au tarif Airbnb</span>
     </div>
   </div>
 </section>
 
-<!-- BOOKING -->
+<!-- LODGIFY WIDGET -->
+<section id="reservation" style="padding:80px 0;background:var(--cream)">
+  <div style="max-width:960px;margin:0 auto;padding:0 52px">
+    <span class="s-tag" style="display:block;margin-bottom:16px">Réservation en ligne</span>
+    <h2 class="s-heading" style="margin-bottom:36px">Vérifier les <em>disponibilités</em></h2>
+    <div id="lodgify-booking-widget"></div>
+    <script>
+      (function(){
+        var s=document.createElement("script");
+        s.src="https://cdn.lodgify.com/api/widget/v2.js";
+        s.async=true;
+        document.head.appendChild(s);
+        s.onload=function(){
+          if(typeof LodgifyWidget!=="undefined"){
+            LodgifyWidget.init({websiteId:"VOTRE_WEBSITE_ID",containerId:"lodgify-booking-widget",currency:"EUR",language:"fr"});
+          }
+        };
+      })();
+    </script>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
 <section id="booking">
   <div class="booking-wrap">
     <div class="booking-head">
       <span class="s-tag">Réservation directe</span>
       <h2 class="booking-title">Préparer<br><em>votre escapade</em></h2>
-      <p class="booking-sub">Remplissez le formulaire — Alice vous répond sous 24h avec confirmation et lien de paiement sécurisé. Aucun paiement demandé ici.</p>
+      <p class="booking-sub">Remplissez le formulaire. Alice vous répond sous 24h avec confirmation et lien de paiement sécurisé. Aucun paiement demandé ici.</p>
     </div>
 
     <div class="romantic">
       <div class="romantic-text">
         <div class="rt">Pack romantique sur demande</div>
-        <div class="rs">Champagne, ballons, décoration — préparé avant votre arrivée.<br>Anniversaire, demande en mariage, soirée parfaite...</div>
+        <div class="rs">Champagne, ballons, décoration, préparé avant votre arrivée.<br>Anniversaire, demande en mariage, soirée parfaite...</div>
       </div>
       <div class="romantic-price">+ 59 €</div>
     </div>
@@ -369,7 +391,7 @@
       </div>
     </form>
     <div class="form-success" id="formSuccess">
-      <h3>Merci — à très vite</h3>
+      <h3>Merci, à très vite</h3>
       <p>Alice vous répond dans les 24h avec tous les détails.<br>Votre parenthèse commence maintenant.</p>
     </div>
   </div>
