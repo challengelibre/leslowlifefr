@@ -312,88 +312,63 @@
 </section>
 
 <!-- LODGIFY WIDGET -->
-<section id="reservation" style="padding:80px 0;background:var(--cream)">
-  <div style="max-width:960px;margin:0 auto;padding:0 52px">
+<section id="booking" style="padding:80px 0;background:var(--cream)">
+  <div style="max-width:900px;margin:0 auto;padding:0 52px">
     <span class="s-tag" style="display:block;margin-bottom:16px">Réservation en ligne</span>
-    <h2 class="s-heading" style="margin-bottom:36px">Vérifier les <em>disponibilités</em></h2>
-    <div id="lodgify-booking-widget"></div>
-    <script>
-      (function(){
-        var s=document.createElement("script");
-        s.src="https://cdn.lodgify.com/api/widget/v2.js";
-        s.async=true;
-        document.head.appendChild(s);
-        s.onload=function(){
-          if(typeof LodgifyWidget!=="undefined"){
-            LodgifyWidget.init({websiteId:"VOTRE_WEBSITE_ID",containerId:"lodgify-booking-widget",currency:"EUR",language:"fr"});
-          }
-        };
-      })();
-    </script>
-  </div>
-</section>
-
-<!-- CONTACT FORM -->
-<section id="booking">
-  <div class="booking-wrap">
-    <div class="booking-head">
-      <span class="s-tag">Réservation directe</span>
-      <h2 class="booking-title">Préparer<br><em>votre escapade</em></h2>
-      <p class="booking-sub">Remplissez le formulaire. Alice vous répond sous 24h avec confirmation et lien de paiement sécurisé. Aucun paiement demandé ici.</p>
-    </div>
-
-    <div class="romantic">
-      <div class="romantic-text">
-        <div class="rt">Pack romantique sur demande</div>
-        <div class="rs">Champagne, ballons, décoration, préparé avant votre arrivée.<br>Anniversaire, demande en mariage, soirée parfaite...</div>
-      </div>
-      <div class="romantic-price">+ 59 €</div>
-    </div>
-
-    <form id="bookingForm">
-      <div class="form-row">
-        <div class="fg"><label class="fl" for="fn">Prénom</label><input class="fi" type="text" id="fn" placeholder="Marie" required></div>
-        <div class="fg"><label class="fl" for="ln">Nom</label><input class="fi" type="text" id="ln" placeholder="Dupont" required></div>
-      </div>
-      <div class="form-row">
-        <div class="fg"><label class="fl" for="em">Email</label><input class="fi" type="email" id="em" placeholder="marie@email.fr" required></div>
-        <div class="fg"><label class="fl" for="ph">Téléphone</label><input class="fi" type="tel" id="ph" placeholder="+33 6 12 34 56 78"></div>
-      </div>
-      <div class="form-row">
-        <div class="fg"><label class="fl" for="ci">Arrivée</label><input class="fi" type="date" id="ci" required></div>
-        <div class="fg"><label class="fl" for="co">Départ</label><input class="fi" type="date" id="co" required></div>
-      </div>
-      <div class="form-row">
-        <div class="fg">
-          <label class="fl" for="oc">Occasion</label>
-          <select class="fs" id="oc">
-            <option>Escapade romantique</option>
-            <option>Anniversaire</option>
-            <option>Demande en mariage</option>
-            <option>Détente &amp; spa</option>
-            <option>Autre</option>
-          </select>
-        </div>
-        <div class="fg">
-          <label class="fl" for="pk">Pack romantique (+59€)</label>
-          <select class="fs" id="pk">
-            <option>Non merci</option>
-            <option>Oui, je veux le pack romantique</option>
-          </select>
-        </div>
-      </div>
-      <div class="form-full">
-        <div class="fg"><label class="fl" for="msg">Message à Alice</label><textarea class="ft" id="msg" placeholder="Une attention particulière, une question, une surprise à préparer..."></textarea></div>
-      </div>
-      <div class="form-cta">
-        <button type="submit" class="btn-submit">Envoyer ma demande</button>
-        <p class="form-note">Réponse garantie sous 24h · Aucun paiement à cette étape</p>
-      </div>
-    </form>
-    <div class="form-success" id="formSuccess">
-      <h3>Merci, à très vite</h3>
-      <p>Alice vous répond dans les 24h avec tous les détails.<br>Votre parenthèse commence maintenant.</p>
-    </div>
+    <h2 class="s-heading" style="margin-bottom:40px">Vérifier les <em>disponibilités</em></h2>
+    <style>
+      :root {
+        --ldg-bnb-background: #F7F2EB;
+        --ldg-bnb-border-radius: 0;
+        --ldg-bnb-box-shadow: 0px 16px 48px 0px rgba(28,28,30,0.08);
+        --ldg-bnb-padding: 20px;
+        --ldg-bnb-input-background: #FDFAF5;
+        --ldg-bnb-button-border-radius: 0;
+        --ldg-bnb-color-primary: #B8945A;
+        --ldg-bnb-color-primary-lighter: #D4B07A;
+        --ldg-bnb-color-primary-darker: #8A6A30;
+        --ldg-bnb-color-primary-contrast: #FDFAF5;
+        --ldg-component-calendar-cell-selection-bg-color: #B8945A;
+        --ldg-component-calendar-cell-selection-color: #FDFAF5;
+        --ldg-component-calendar-cell-selected-bg-color: #D4B07A;
+        --ldg-component-calendar-cell-selected-color: #1C1C1E;
+        --ldg-bnb-font-family: 'Inter', system-ui, sans-serif;
+      }
+      #lodgify-book-now-box { width: 100%; }
+    </style>
+    <div
+      id="lodgify-book-now-box"
+      data-rental-id="736897"
+      data-website-id="622165"
+      data-slug="alice-delvar"
+      data-language-code="fr"
+      data-new-tab="true"
+      data-version="stable"
+      data-check-in-label="Arrivée"
+      data-check-out-label="Départ"
+      data-guests-label="Invités"
+      data-guests-singular-label="{{NumberOfGuests}} invité"
+      data-guests-plural-label="{{NumberOfGuests}} invités"
+      data-location-input-label="Emplacement"
+      data-total-price-label="Prix total :"
+      data-select-dates-to-see-price-label="Sélectionnez les dates pour voir le prix total"
+      data-minimum-price-per-night-first-label="À partir de"
+      data-minimum-price-per-night-second-label="par nuit"
+      data-book-button-label="Réserver maintenant"
+      data-guests-breakdown-label="Invités"
+      data-adults-label='{"one":"adulte","other":"adultes"}'
+      data-adults-description="Âges {minAge} ou plus"
+      data-children-label='{"one":"enfant","other":"enfants"}'
+      data-children-description="Âges {minAge} - {maxAge}"
+      data-children-not-allowed-label="Non adapté aux enfants"
+      data-infants-label='{"one":"bébé","other":"bébés"}'
+      data-infants-description="Moins de {maxAge}"
+      data-infants-not-allowed-label="Non adapté aux bébés"
+      data-pets-label='{"one":"animal de compagnie","other":"animaux de compagnie"}'
+      data-pets-not-allowed-label="Non autorisé"
+      data-done-label="Terminé"
+    ></div>
+    <script src="https://app.lodgify.com/lib/book-now-box/book-now-box.js" defer></script>
   </div>
 </section>
 
@@ -431,19 +406,7 @@
 <script>
   const nav = document.getElementById('navbar');
   window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>50));
-  document.getElementById('bookingForm').addEventListener('submit',function(e){
-    e.preventDefault();
-    this.style.display='none';
-    const s=document.getElementById('formSuccess');
-    s.style.display='block';
-    s.scrollIntoView({behavior:'smooth',block:'center'});
-  });
-  const today=new Date().toISOString().split('T')[0];
-  document.getElementById('ci').min=today;
-  document.getElementById('co').min=today;
-  document.getElementById('ci').addEventListener('change',function(){
-    document.getElementById('co').min=this.value;
-  });
+
 </script>
 </body>
 </html>
